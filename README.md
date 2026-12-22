@@ -114,7 +114,8 @@ references/（按需展开，渐进披露）
 ├── archive-continuity.md   文件结构、归档 CHECKPOINT 与快照规则（建盘/收口归档时读）
 ├── html-digest.md          HTML 沉淀的结构、行文与自检（归档后生成时读）
 ├── memory-index.md         跨期记忆索引（归档/重建/迁移时读）
-└── migration.md            首次建索引与旧快照回溯（只在那时读）
+├── migration.md            首次建索引与旧快照回溯（只在那时读）
+└── progress-template.md    progress.md 完整模板与字段说明（建盘/首次写入前读）
 ```
 
 访谈的素材永远来自你的原话——references 是看素材的镜头，不是提问的题库。流程文件（日志/报告/归档/索引）只在对应阶段加载，访谈进行中不占上下文。
