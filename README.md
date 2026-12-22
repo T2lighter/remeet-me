@@ -111,7 +111,7 @@ references/（按需展开，渐进披露）
 ├── anchors.md              方向的展开——"往哪挖"（聊到职业/学习时读）
 ├── question-log.md         提问日志格式规范（写日志时读）
 ├── output-report.md        报告结构与自检清单（用户点头出报告时读）
-├── archive-continuity.md   归档 CHECKPOINT 与快照规则（收口归档时读）
+├── archive-continuity.md   文件结构、归档 CHECKPOINT 与快照规则（建盘/收口归档时读）
 ├── html-digest.md          HTML 沉淀的结构、行文与自检（归档后生成时读）
 ├── memory-index.md         跨期记忆索引（归档/重建/迁移时读）
 └── migration.md            首次建索引与旧快照回溯（只在那时读）
@@ -164,7 +164,7 @@ remeet-me/
 │   ├── anchors.md              # 理论锚点详解（按需查阅）
 │   ├── question-log.md         # 提问日志格式规范（写日志时读）
 │   ├── output-report.md        # 报告结构与自检（生成报告时读）
-│   ├── archive-continuity.md   # 归档 CHECKPOINT 与快照规则（收口时读）
+│   ├── archive-continuity.md   # 文件结构、归档 CHECKPOINT 与快照规则（建盘/收口时读）
 │   ├── html-digest.md          # HTML 沉淀结构、行文与自检（归档后生成时读）
 │   ├── memory-index.md         # 跨期记忆索引（归档/重建/迁移时读）
 │   ├── migration.md            # 首次建索引与旧快照回溯（只在那时读）
