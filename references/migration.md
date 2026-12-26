@@ -4,7 +4,7 @@
 
 ## 1. 范围
 
-`archive/*-progress.md`、`archive/*-report.md`、`archive/*-沉淀.html`。不纳入 `*-question-log.md`、样式/脚本。**所有快照都落到它所属的自然周（`YYYY-Wnn`），不分事件式期号。**
+`archive/*-progress.md`、`archive/*-report.md`、`archive/*-沉淀.html`。不纳入 `*-question-log.md`、样式/脚本。**所有快照都落到它所属的自然周（`YYYY-Wnn`，即该快照自己的期号——本场会话开始日所在周；不是本次迁移会话所在周），不分事件式期号。**
 
 **回溯不在本次访谈里做**：单独开一次会话，或明确告诉用户"这次只补历史、不聊新的"。
 
